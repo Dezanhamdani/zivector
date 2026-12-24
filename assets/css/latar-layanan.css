@@ -1,0 +1,35 @@
+/* Latar samar miring di kartu layanan */
+#layanan .tilt {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+#layanan .tilt::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 4%;
+  right: -6%;
+  width: min(78%, 380px);
+  aspect-ratio: 4 / 3;
+  background: var(--art) center / contain no-repeat;
+  opacity: 0.2;
+  transform: perspective(700px) rotateY(-30deg) rotateX(12deg) rotate(-7deg);
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+#layanan .tilt:hover::before {
+  opacity: 0.34;
+}
+#layanan .tilt:nth-child(1) {
+  --art: url("../img/layanan/web.svg");
+}
+#layanan .tilt:nth-child(2) {
+  --art: url("../img/layanan/mobile.svg");
+}
+#layanan .tilt:nth-child(3) {
+  --art: url("../img/layanan/uiux.svg");
+}
+#layanan .tilt:nth-child(4) {
+  --art: url("../img/layanan/it.svg");
+}
