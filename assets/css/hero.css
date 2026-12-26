@@ -1,0 +1,209 @@
+h1 {
+  font-family: Unbounded, Manrope, sans-serif;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  min-height: 620px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+h1 {
+  font-size: clamp(34px, 5.2vw, 66px);
+}
+h1 > span {
+  display: block;
+}
+h1 em {
+  display: inline-block;
+  font-style: normal;
+  animation: fly 0.8s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+@keyframes fly {
+  from {
+    opacity: 0;
+    transform: translateY(-0.8em) rotateX(90deg) scale(1.8);
+    filter: blur(14px);
+  }
+}
+h1 > span:last-child {
+  position: relative;
+  width: max-content;
+}
+h1 > span:last-child em {
+  color: var(--sky);
+  animation:
+    fly 0.7s cubic-bezier(0.2, 1.6, 0.4, 1) both,
+    glow 2.4s 2.6s ease-in-out infinite;
+}
+@keyframes glow {
+  50% {
+    text-shadow:
+      0 0 18px #0055ff,
+      0 0 48px #0055ff;
+    color: #fff;
+  }
+}
+h1 > span:last-child:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 40px;
+  height: 40px;
+  margin: -20px;
+  border-radius: 50%;
+  border: 3px solid var(--sky);
+  opacity: 0;
+  pointer-events: none;
+  animation: boom 1s 2.1s ease-out;
+}
+@keyframes boom {
+  0% {
+    opacity: 1;
+    transform: scale(0.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(12);
+  }
+}
+.hero > div > p,
+.hero > div > .btn {
+  animation: up 0.8s 2.3s both;
+}
+.hero > canvas {
+  animation: zoom 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes zoom {
+  from {
+    opacity: 0;
+    transform: scale(0.4) rotate(-25deg);
+  }
+}
+#stars {
+  position: absolute;
+  left: 0;
+  top: 68px;
+  width: 100%;
+  height: 700px;
+  z-index: -1;
+  pointer-events: none;
+}
+h1 s {
+  text-decoration: none;
+  color: #64769f;
+  position: relative;
+}
+h1 s:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 55%;
+  height: 6px;
+  width: 100%;
+  background: var(--blue);
+  box-shadow: 0 0 18px var(--blue);
+  transform-origin: left;
+  animation: strike 0.5s 1.6s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+    filter: blur(10px);
+  }
+}
+@keyframes strike {
+  from {
+    transform: scaleX(0);
+  }
+}
+.hero p {
+  font-size: 18px;
+  max-width: 46ch;
+  margin: 26px 0 30px;
+}
+#globe {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: pan-y;
+  justify-self: center;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 18px 0 30px;
+}
+.chips button {
+  font:
+    600 13px Manrope,
+    sans-serif;
+  color: var(--text);
+  background: #ffffff0a;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 7px 15px;
+  cursor: pointer;
+}
+.chips button[aria-pressed="true"] {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+.mq {
+  overflow: hidden;
+  border-block: 1px solid var(--line);
+  padding: 20px 0;
+  white-space: nowrap;
+  font:
+    500 22px Unbounded,
+    sans-serif;
+  color: #ffffff66;
+}
+.mq div {
+  display: inline-block;
+  animation: mq 30s linear infinite;
+}
+@keyframes mq {
+  to {
+    transform: translateX(-50%);
+  }
+}
+h1 {
+  font-size: clamp(28px, 4.5vw, 54px) !important;
+}
+h1 > span {
+  white-space: nowrap;
+}
+h1 s {
+  display: inline-block;
+  white-space: nowrap;
+}
+h1 s:after {
+  z-index: 2;
+}
+@media (max-width: 820px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero > div > .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-size: clamp(28px, 8.2vw, 56px) !important;
+  }
+  .hero > * {
+    min-width: 0;
+  }
+}

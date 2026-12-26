@@ -1,0 +1,26 @@
+.demo {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  align-items: center;
+}
+.demo svg {
+  width: 100%;
+  touch-action: none;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background:
+    linear-gradient(var(--line) 1px, transparent 1px) 0 0/32px 32px,
+    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0/32px 32px;
+}
+.h {
+  fill: #fff;
+  stroke: var(--blue);
+  stroke-width: 4;
+  cursor: grab;
+}
+@media (max-width: 820px) {
+  .demo {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,8 @@
+nav .logo { cursor: pointer; }
+nav .logo .huruf { display: inline-flex; }
+nav .logo .huruf span { display: inline-block; }
+nav .logo.main svg path { stroke: #7eb0ff; stroke-width: 14; stroke-dasharray: 1; animation: logo-garis 0.9s ease both, logo-isi 0.4s 0.8s ease both; }
+nav .logo.main .huruf span { animation: logo-huruf 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+@keyframes logo-garis { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes logo-isi { from { fill-opacity: 0; stroke-opacity: 1; } to { fill-opacity: 1; stroke-opacity: 0; } }
+@keyframes logo-huruf { from { opacity: 0; transform: translateY(10px); filter: blur(5px); } to { opacity: 1; transform: none; filter: none; } }

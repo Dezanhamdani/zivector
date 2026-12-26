@@ -1,0 +1,47 @@
+#bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--sky);
+  width: 0;
+  z-index: 20;
+}
+nav {
+  position: sticky;
+  top: env(safe-area-inset-top, 0);
+  z-index: 10;
+  backdrop-filter: blur(16px);
+  background: #01040db0;
+  border-bottom: 1px solid var(--line);
+}
+nav .w {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+}
+.links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  font-size: 14px;
+}
+@media (max-width: 820px) {
+  .links a:not(.btn) {
+    display: none;
+  }
+  nav .btn {
+    padding: 8px 14px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+  nav .logo {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  nav .logo svg {
+    width: 44px;
+    height: auto;
+  }
+}

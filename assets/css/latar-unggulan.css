@@ -1,0 +1,35 @@
+/* Latar samar miring di kartu "Mengapa memilih ZIVECTOR" */
+#unggulan .tilt {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+#unggulan .tilt::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 4%;
+  right: -6%;
+  width: min(78%, 360px);
+  aspect-ratio: 4 / 3;
+  background: var(--art) center / contain no-repeat;
+  opacity: 0.2;
+  transform: perspective(700px) rotateY(-30deg) rotateX(12deg) rotate(-7deg);
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+#unggulan .tilt:hover::before {
+  opacity: 0.34;
+}
+#unggulan .tilt:nth-child(1) {
+  --art: url("../img/unggulan/konsultasi.svg");
+}
+#unggulan .tilt:nth-child(2) {
+  --art: url("../img/unggulan/satu-tim.svg");
+}
+#unggulan .tilt:nth-child(3) {
+  --art: url("../img/unggulan/desain.svg");
+}
+#unggulan .tilt:nth-child(4) {
+  --art: url("../img/unggulan/bahasa.svg");
+}

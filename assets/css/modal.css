@@ -1,0 +1,59 @@
+#info {
+  margin: auto;
+  max-width: min(520px, 92vw);
+  padding: 30px;
+  border-radius: 22px;
+  border: 1px solid #2a4a8f;
+  background: #08112a;
+  color: #f4f7ff;
+}
+#info::backdrop {
+  background: #000b;
+  backdrop-filter: blur(6px);
+}
+#info h3 {
+  margin-bottom: 12px;
+}
+#info ul {
+  margin: 14px 0 24px 20px;
+}
+#info .btn {
+  border: 0;
+  cursor: pointer;
+  margin: 0 8px 8px 0;
+  font:
+    800 15px Manrope,
+    sans-serif;
+  color: #fff;
+}
+#neg {
+  margin: auto;
+  width: min(460px, 92vw);
+  max-height: 85vh;
+  padding: 24px;
+  border-radius: 22px;
+  border: 1px solid #2a4a8f;
+  background: #08112a;
+  color: #f4f7ff;
+}
+#neg::backdrop {
+  background: #000b;
+  backdrop-filter: blur(6px);
+}
+#neg img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  margin: 16px 0;
+}
+#neg p {
+  margin: 14px 0 20px;
+}
+#neg button {
+  border: 0;
+  color: #fff;
+  font:
+    800 14px Manrope,
+    sans-serif;
+  cursor: pointer;
+}

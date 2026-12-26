@@ -1,0 +1,64 @@
+.cta {
+  border-radius: 30px;
+  padding: 64px 24px;
+  text-align: center;
+  background: radial-gradient(
+    circle at 50% 120%,
+    #3b86ff,
+    #0047d9 40%,
+    #061a52 80%
+  );
+}
+.cta h2 {
+  margin: 0 auto 14px;
+}
+.cta p {
+  color: #fff;
+  margin-bottom: 30px;
+}
+.cta .btn {
+  margin: 6px;
+}
+#wa[hidden] {
+  display: none;
+}
+#wa {
+  position: fixed;
+  right: 18px;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 9;
+  background: #128c4a;
+}
+
+#kontak {
+  padding: 120px 0 0 !important;
+}
+.cta {
+  padding: 96px 24px;
+  border: 1px solid #ffffff22;
+}
+.badge {
+  box-sizing: content-box;
+  padding: 14px;
+  border-radius: 16px;
+  background: #0055ff26;
+  border: 1px solid #2a4a8f;
+  color: var(--sky);
+  margin-bottom: 20px;
+}
+.cta .badge {
+  background: #ffffff1f;
+  border-color: #ffffff44;
+  color: #fff;
+}
+.cta .btn .ic {
+  margin-right: 6px;
+}
+@media (max-width: 820px) {
+  #kontak {
+    padding-top: 80px !important;
+  }
+}
+.wa-link[hidden] {
+  display: none;
+}
