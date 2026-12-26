@@ -1,5 +1,12 @@
 # Catatan Perubahan
 
+## 2026-12-26 - Desain ulang "Karya pilihan" dan halaman Galeri
+
+- 2026-12-26: galeri.html diringkas menjadi tiga kartu proyek; detail.html (detail.js) baru untuk halaman tiap proyek; galeri.js dihapus.
+- Tiap aplikasi: layar besar, thumbnail di kanannya, detail singkat; posisi berselang-seling.
+- Halaman baru `galeri.html` lewat tombol "Lihat semua karya".
+- Teks disesuaikan dengan isi gambar.
+
 ## 2026-12-24 - Susun ulang struktur folder dan pembaruan tampilan
 
 ### Struktur
