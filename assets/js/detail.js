@@ -47,6 +47,56 @@
         [1, "Keranjang", "Daftar pesanan, total harga, dan checkout."],
       ],
     },
+    "solterfarm-iot": {
+      nama: "SolterFarm Smart Farming", jenis: "Sistem informasi peternakan sapi", platform: "Web dan IoT", aksen: "#22d3a6", web: true,
+      ringkas: "Sistem informasi peternakan sapi berbasis web dan Internet of Things untuk SolterFarm Suci Kidul.",
+      tentang: "Aplikasi ini membantu pengelolaan data ternak, pencatatan riwayat kesehatan, pengelolaan data penjualan, serta monitoring suhu tubuh sapi dan suhu lingkungan kandang secara real-time menggunakan sensor IoT. Dibangun berbasis web dengan metode Prototype agar pengelolaan dan pemantauan peternakan terintegrasi.",
+      hasil: "Informasi data ternak, riwayat kesehatan sapi, data penjualan, serta hasil monitoring suhu tubuh sapi dan suhu kandang, yang diakses oleh Admin, Owner, dan Peternak sesuai hak akses masing-masing.",
+      pengguna: "Admin, Owner, dan Peternak.",
+      teknologi: "Laravel, PHP, JavaScript, CSS, HeidiSQL",
+      fitur: ["Pengelolaan data ternak", "Riwayat kesehatan sapi", "Data penjualan", "Monitoring suhu tubuh sapi real-time", "Monitoring suhu lingkungan kandang", "Hak akses Admin, Owner, dan Peternak"],
+      layar: [["sf-iot-1", "Dashboard", "Ringkasan data peternakan."], ["sf-iot-2", "Monitoring", "Pemantauan data dan grafik suhu."], ["sf-iot-3", "Data ternak", "Pengelolaan data sapi."], ["sf-iot-4", "Perangkat IoT", "Rangkaian sensor di lapangan."]],
+    },
+    "solterfarm-web": {
+      nama: "SolterFarm Company Profile", jenis: "Website company profile", platform: "Web", aksen: "#4caf50", web: true,
+      ringkas: "Website profil untuk memperkenalkan usaha, informasi, dan aktivitas peternakan SolterFarm kepada masyarakat.",
+      tentang: "Website menyediakan profil perusahaan, produk peternakan seperti sapi, domba, pakan, serta obat dan vitamin, dilengkapi galeri, video edukasi, artikel, dan dokumentasi kegiatan untuk membangun citra profesional SolterFarm secara digital.",
+      hasil: "Media informasi digital yang dapat diakses masyarakat dan calon pelanggan untuk mengenal perusahaan, melihat produk, dan memperoleh informasi seputar kegiatan dan dunia peternakan.",
+      pengguna: "Masyarakat dan calon pelanggan, serta admin yang mengelola konten.",
+      teknologi: "Laravel, PHP, JavaScript, CSS, HeidiSQL",
+      fitur: ["Profil perusahaan", "Katalog produk peternakan", "Galeri foto", "Video edukasi", "Artikel", "Dokumentasi kegiatan"],
+      layar: [["sf-web-1", "Beranda", "Halaman utama SolterFarm."], ["sf-web-2", "Simulasi harga", "Perkiraan harga untuk calon pelanggan."], ["sf-web-3", "Masuk", "Akses pengelola."], ["sf-web-4", "Dashboard", "Pengelolaan konten website."]],
+    },
+    "spk-jurusan": {
+      nama: "SPK Rekomendasi Jurusan", jenis: "Sistem pendukung keputusan", platform: "Web",
+      teknologi: "Laravel, Tailwind CSS, PHP, MySQL", aksen: "#2f8fff", web: true,
+      ringkas: "Sistem berbasis web yang membantu siswa SMA At-Tajdid Boarding School menentukan program studi berdasarkan minat RIASEC.",
+      tentang: "Sistem memakai metode Simple Additive Weighting (SAW) dengan enam dimensi RIASEC untuk mengolah hasil asesmen dan menentukan tingkat kecocokan siswa terhadap alternatif program studi.",
+      hasil: "Profil minat siswa, nilai perhitungan SAW, serta peringkat rekomendasi dari 199 program studi pada lima PTN, yang dapat diakses siswa dan Guru BK.",
+      pengguna: "Siswa dan Guru BK.",
+      fitur: ["Asesmen minat RIASEC", "Profil minat siswa", "Perhitungan metode SAW", "Peringkat rekomendasi jurusan", "Akses siswa dan Guru BK"],
+      layar: [],
+    },
+    "villa-booking": {
+      nama: "Villa Booking", jenis: "Pemesanan villa online", platform: "Web",
+      teknologi: "Laravel, Tailwind CSS, PHP, MySQL", aksen: "#2f8fff", web: true,
+      ringkas: "Aplikasi web untuk mencari informasi, memilih, dan memesan villa secara online.",
+      tentang: "Tersedia berbagai tipe villa dengan informasi fasilitas, kapasitas, dan detail kamar. Pengguna memilih tanggal dan durasi menginap, melihat ringkasan biaya, lalu memilih metode pembayaran seperti transfer bank atau e-wallet.",
+      hasil: "Website pemesanan villa yang modern, responsif, dan mudah digunakan, dari landing page sampai halaman metode pembayaran.",
+      pengguna: "Calon tamu yang ingin memesan villa.",
+      fitur: ["Katalog villa dan tipe kamar", "Detail fasilitas dan kapasitas", "Pemilihan tanggal dan durasi", "Perhitungan total biaya", "Pilihan metode pembayaran"],
+      layar: [],
+    },
+    "jabar-saber-hoaks": {
+      nama: "Jabar Saber Hoaks", jenis: "Informasi dan literasi digital", platform: "Aplikasi mobile",
+      teknologi: "Flutter, Dart, CodeIgniter 4, PHP, MySQL, REST API, JSON, SharedPreferences", aksen: "#22b8f0",
+      ringkas: "Aplikasi mobile untuk mengakses klarifikasi hoaks, konten literasi digital, dan artikel edukasi.",
+      tentang: "Dikembangkan dengan Flutter, berantarmuka sederhana dan responsif, serta terintegrasi dengan API untuk menampilkan informasi secara dinamis.",
+      hasil: "Aplikasi dengan tiga fitur utama, yaitu Klarifikasi, Literasi, dan Artikel, dilengkapi dashboard dan navigasi antarmodul.",
+      pengguna: "Masyarakat umum.",
+      fitur: ["Klarifikasi hoaks", "Literasi digital", "Artikel edukasi", "Dashboard", "Integrasi data lewat API"],
+      layar: [],
+    },
   };
 
   const main = document.getElementById("detail");
@@ -58,12 +108,13 @@
   const d = PROYEK[kunci];
   const urut = Object.keys(PROYEK);
   const lanjut = urut[(urut.indexOf(kunci) + 1) % urut.length];
-  const gambar = (n) => "assets/img/karya/" + kunci + n + ".svg";
+  const gambar = (n) => "assets/img/karya/" + (d.web ? n + ".jpg" : kunci + n + ".svg");
 
   document.title = d.nama + " - ZIVECTOR";
   main.style.setProperty("--aksen", d.aksen);
+  main.classList.toggle("dt-web", !!d.web);
   main.innerHTML = `
-    <a class="dt-balik" href="galeri.html">&#8249; Semua karya</a>
+    <a class="dt-balik" href="${d.web ? "index.html#karya" : "galeri.html"}">&#8249; Semua karya</a>
     <header class="dt-kepala">
       <h1>${d.nama}</h1>
       <p>${d.ringkas}</p>
@@ -74,7 +125,7 @@
         <p>${d.tentang}</p>
         <dl>
           <dt>Kategori</dt><dd>${d.jenis}</dd>
-          <dt>Platform</dt><dd>Aplikasi mobile</dd>
+          <dt>Platform</dt><dd>${d.platform || "Aplikasi mobile"}</dd>${d.teknologi ? `<dt>Teknologi</dt><dd>${d.teknologi}</dd>` : ""}
           <dt>Pengguna</dt><dd>${d.pengguna}</dd>
         </dl>
       </div>
@@ -83,7 +134,8 @@
         <ul>${d.fitur.map((f) => `<li>${f}</li>`).join("")}</ul>
       </div>
     </div>
-    <h2>Alur layar</h2>
+    ${d.hasil ? `<h2>Hasil proyek</h2><p>${d.hasil}</p>` : ""}
+    ${d.layar.length ? `<h2>${d.web ? "Tampilan sistem" : "Alur layar"}</h2>` : ""}
     <ol class="dt-layar">${d.layar
       .map(
         ([n, judul, teks]) => `
