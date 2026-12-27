@@ -1,0 +1,33 @@
+/* Tab kategori Karya pilihan */
+.kt-tab{display:flex;gap:6px;width:max-content;max-width:100%;overflow-x:auto;margin:32px auto 0;padding:6px;border:1px solid var(--line);border-radius:99px;background:#08112a}
+.kt-tab button{display:flex;align-items:center;gap:8px;white-space:nowrap;padding:11px 22px;border:0;border-radius:99px;background:none;color:var(--mute);font:700 14px Manrope,system-ui,sans-serif;cursor:pointer}
+.kt-tab button[aria-selected=true]{background:var(--blue);color:#fff;box-shadow:0 8px 24px #0055ff66}
+.kt-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:40px}
+.kt-kartu{display:flex;flex-direction:column;border:1px solid color-mix(in srgb,var(--aksen) 30%,transparent);border-radius:26px;background:#060d22;overflow:hidden;transition:transform .3s,border-color .3s}
+.kt-kartu:hover{transform:translateY(-6px);border-color:var(--aksen)}
+.kt-gambar{padding:22px;background:radial-gradient(circle at 50% 100%,color-mix(in srgb,var(--aksen) 40%,transparent),transparent 70%)}
+.kt-gambar svg{display:block;width:100%}
+.kt-isi{display:flex;flex-direction:column;flex:1;padding:24px}
+.kt-isi h3{font-size:21px;margin:8px 0 10px}
+.kt-isi ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.kt-isi li{font-size:13px;padding:6px 13px;border-radius:99px;border:1px solid color-mix(in srgb,var(--aksen) 45%,transparent);background:color-mix(in srgb,var(--aksen) 12%,transparent)}
+.kt-isi .btn{margin-top:auto;align-self:flex-start}
+/* perbaikan jarak tombol "Lihat detail" */
+.case-info ul{margin-bottom:28px}
+.case-info .btn{display:inline-flex;align-items:center;gap:8px}
+.case-info .btn::after{content:"→"}
+@media(max-width:560px){.kt-tab{border-radius:18px;flex-wrap:wrap;justify-content:center;width:100%}.kt-tab button{flex:1 1 40%;justify-content:center;padding:10px}.case-info .btn{width:100%;justify-content:center}}
+/* proyek asli: kartu lebar */
+.kt-besar{grid-column:1/-1;flex-direction:row}
+.kt-besar .kt-gambar{flex:1.4;display:flex;align-items:center}.kt-besar .kt-isi{flex:1;justify-content:center}.kt-besar .kt-isi h3{font-size:28px}
+.kt-isi .btn{margin-top:0}.kt-isi ul+.btn{margin-top:auto}.kt-besar .kt-isi ul+.btn{margin-top:0}.kt-isi .btn+.btn{margin:12px 0 0}
+.kt-detail{border:0;cursor:pointer;color:#fff;font:800 15px Manrope,system-ui,sans-serif}
+.kt-dlg{margin:auto;width:min(800px,94vw);max-height:88vh;padding:28px;border-radius:24px;border:1px solid #2a4a8f;background:#08112a;color:#f4f7ff}.kt-dlg::backdrop{background:#000c;backdrop-filter:blur(8px)}
+.kt-dlg img{display:block;width:100%;border-radius:14px;margin:16px 0}.kt-dlg h4{margin:20px 0 6px}.kt-dlg ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}.kt-dlg li{padding:6px 13px;border:1px solid #2a4a8f;border-radius:99px;font-size:13px}
+.kt-tutup{float:right;width:36px;height:36px;border-radius:50%;border:1px solid #2a4a8f;background:none;color:#fff;font-size:20px;cursor:pointer}
+.kt-acara{margin-top:72px}.kt-acara figure{font-size:14px}.kt-foto{position:relative;aspect-ratio:4/3;display:grid;place-items:center;border-radius:20px;overflow:hidden;background:linear-gradient(150deg,#3a2470,#0b1636);margin-bottom:12px;font-size:36px;color:#b47cff}.kt-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.kt-besar{flex-direction:column}}
+/* kartu yang mengikuti proyek utama juga selebar penuh */
+.kt-besar~.kt-kartu{grid-column:1/-1;flex-direction:row}
+.kt-besar~.kt-kartu .kt-gambar{flex:1}.kt-besar~.kt-kartu .kt-isi{flex:1.4;justify-content:center}.kt-besar~.kt-kartu .kt-isi .btn{margin-top:0}
+@media(max-width:760px){.kt-besar~.kt-kartu{flex-direction:column}}

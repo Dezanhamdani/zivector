@@ -233,3 +233,13 @@
     height: 36px;
   }
 }
+
+/* halaman detail proyek web: gambar mendatar */
+.dt-web .dt-layar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.dt-web .dt-layar .gl-layar,.dt-web .dt-besar .gl-layar{display:block;width:100%;height:auto;aspect-ratio:auto;padding:0;border:0;border-radius:14px;overflow:hidden;background:none}
+.dt-web .gl-layar img{position:static;top:auto;left:auto;width:100%;max-width:100%}
+.dt-web .dt-layar img,.dt-web .dt-besar img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.dt-web .dt-layar button{width:100%}
+.dt-web .dt-besar .gl-layar{width:min(960px,78vw)}
+.dt-web>p+h2{margin-top:40px}.dt-web>h2+.dt-layar{margin-top:20px}
+.dt-web .dt-layar li img{max-height:340px;object-fit:contain}
